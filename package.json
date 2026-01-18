@@ -1,0 +1,31 @@
+{
+  "name": "on-chain-todo-list",
+  "version": "1.0.0",
+  "description": "On-Chain Personal To-Do List - Web3 Portfolio Project",
+  "type": "commonjs",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:sepolia": "hardhat run scripts/deploy.ts --network sepolia",
+    "deploy:localhost": "hardhat run scripts/deploy.ts --network localhost",
+    "node": "hardhat node"
+  },
+  "keywords": [
+    "solidity",
+    "ethereum",
+    "hardhat",
+    "web3",
+    "todo"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.4.0",
+    "@types/node": "^25.0.9",
+    "dotenv": "^16.6.1",
+    "hardhat": "^2.28.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
